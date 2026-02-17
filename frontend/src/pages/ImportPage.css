@@ -1,0 +1,27 @@
+.upload-zone {
+  border: 2px dashed var(--border-strong); border-radius: var(--radius-lg);
+  padding: 40px; text-align: center; cursor: pointer;
+  transition: all var(--transition);
+}
+.upload-zone:hover { border-color: var(--accent); background: var(--accent-light); }
+.upload-icon { font-size: 2rem; margin-bottom: 8px; color: var(--text-muted); }
+.divider { position: relative; text-align: center; }
+.divider span { background: var(--bg-white); padding: 0 12px; color: var(--text-muted); font-size: 0.8rem; position: relative; z-index: 1; }
+.divider::before { content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: var(--border); }
+
+.col-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.col-item { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: var(--bg-subtle); border-radius: var(--radius); border: 1px solid var(--border); font-size: 0.82rem; }
+
+.result-banner {
+  background: linear-gradient(135deg, #e8f5f1, #f0faf7); border: 1px solid rgba(26,107,90,0.2);
+  border-radius: var(--radius-lg); padding: 32px;
+}
+.result-banner h2 { margin-bottom: 24px; color: var(--accent); }
+.result-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+.result-stat { text-align: center; background: white; border-radius: var(--radius); padding: 20px; border: 1px solid rgba(26,107,90,0.12); }
+.rs-num { display: block; font-family: var(--font-display); font-size: 2.2rem; font-weight: 600; line-height: 1; }
+.rs-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-top: 4px; display: block; }
+.result-stat.imported .rs-num { color: var(--success); }
+.result-stat.duplicates .rs-num { color: var(--warning); }
+.result-stat.errors .rs-num { color: var(--danger); }
+.consistency-note { background: white; border-radius: var(--radius); padding: 14px 16px; font-size: 0.875rem; color: var(--text-secondary); border: 1px solid rgba(26,107,90,0.15); }

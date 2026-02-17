@@ -1,0 +1,13 @@
+.filters-bar { display: flex; gap: 10px; padding: 14px 16px; flex-wrap: wrap; align-items: center; }
+.search-wrap { position: relative; flex: 1; min-width: 240px; }
+.search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 1rem; pointer-events: none; }
+.search-input { padding-left: 32px !important; }
+.filter-select { min-width: 160px; flex-shrink: 0; }
+.bulk-bar { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--accent-light); border-bottom: 1px solid rgba(26,107,90,0.15); font-size: 0.875rem; color: var(--accent); }
+.student-name { font-weight: 500; color: var(--text-primary); }
+.text-truncate { display: block; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.82rem; }
+.prog-name { font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); }
+.gpa-pill { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 600; font-family: var(--font-mono); }
+.gpa-high { background: var(--success-light); color: var(--success); }
+.gpa-mid  { background: var(--warning-light); color: var(--warning); }
+.gpa-low  { background: var(--danger-light); color: var(--danger); }
